@@ -20,4 +20,4 @@ Hardware required...
 * Raspberry Pi Zero W
 * SD Card
 * Power supply for Rpi
-* DAC card, compatible with hifiberry
+* DAC card, compatible with hifiberry ($5 pHat based on PMC 5102 [here](https://www.diymore.cc/products/i2s-pcm5102-dac-decoder-32bit-player-module-than-es9023-pcm1794-for-raspberry-pi))
