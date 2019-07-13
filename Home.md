@@ -2,8 +2,8 @@ Steps to success...
 
 1. flash an SD card with the raspbian image, using Balena flash utility (on mac)
 2. Use this [tutorial](https://learn.adafruit.com/raspberry-pi-zero-creation/text-file-editing) to make it headless and connect to the wifi network.
-* cp wpa_supplicant.conf and edit for wifi credentials
-* `touch ssh` in the boot directory to make an ssh file
+    * cp wpa_supplicant.conf and edit for wifi credentials
+    * `touch ssh` in the boot directory to make an ssh file
 
 Hardware required...
 * Raspberry Pi Zero W
