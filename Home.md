@@ -11,6 +11,7 @@ Steps to success...
     1. edit the file `/boot/config.txt`
     2. remove the line `dtparam=audio=on`
     3. replace it with `dtoverlay=hifiberry-dac`
+7. Use this [tutorial](https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/) to setup shairport-sync (airplay software)
 
 Hardware required...
 * Raspberry Pi Zero W
