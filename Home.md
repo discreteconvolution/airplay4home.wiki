@@ -7,6 +7,10 @@ Steps to success...
 3. Figure out the IP address of the pi (use router to see what pops up)
 4. ssh into the pi using `ssh pi@192.169.1.xxx`.  default password is `raspberry`
 5. change password from default, using `passwd`.
+6. Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
+    1. edit the file `/boot/config.txt`
+    2. remove the line `dtparam=audio=on`
+    3. replace it with `dtoverlay=hifiberry-dac`
 
 Hardware required...
 * Raspberry Pi Zero W
