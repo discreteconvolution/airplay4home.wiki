@@ -13,7 +13,8 @@ Steps to success...
     3. replace it with `dtoverlay=hifiberry-dac`
 7. Use this [tutorial](https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/) to setup shairport-sync (airplay software)
 8. reboot, and now shairport should be working.  the device is called `Raspberrypi`.  Let's change it
-9. edit `/etc/shairport-sync.conf`
+9. edit `/usr/local/etc/shairport-sync.conf`
+    * uncomment the line and edit for the name, `name = "YOURNAMEGOESHERE"; // This means "Hostname" -- see below. This is the name the service will advertise to iTunes.`
 
 Hardware required...
 * Raspberry Pi Zero W
