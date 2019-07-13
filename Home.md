@@ -5,8 +5,8 @@ Steps to success...
     * cp wpa_supplicant.conf and edit for wifi credentials
     * `touch ssh` in the boot directory to make an ssh file
 3. Figure out the IP address of the pi (use router to see what pops up)
-4. ssh into the pi using 'ssh pi@192.169.1.xxx'.  default password is 'raspberry'
-5. change password from default, using 'passwd'.
+4. ssh into the pi using `ssh pi@192.169.1.xxx`.  default password is `raspberry`
+5. change password from default, using `passwd`.
 
 Hardware required...
 * Raspberry Pi Zero W
