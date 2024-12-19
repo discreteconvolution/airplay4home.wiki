@@ -21,3 +21,6 @@ Hardware required...
 * SD Card
 * Power supply for Rpi
 * DAC card, compatible with hifiberry ($5 pHat based on PMC 5102 [here](https://www.diymore.cc/products/i2s-pcm5102-dac-decoder-32bit-player-module-than-es9023-pcm1794-for-raspberry-pi))
+
+I'm now buying PCM5102 boards from aliexpress for about $1 (search GY-PCM5102)
+![image](https://github.com/user-attachments/assets/455303b7-0f4f-4c55-a1f7-fb90ec11190a)
