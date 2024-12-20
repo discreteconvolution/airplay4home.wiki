@@ -3,10 +3,11 @@ Steps to success (new way)...
 2)  Select pi zero w and default os, configure the settings page to enable ssh and the wifi credentials
 https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
 3) Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
-    1. edit the file `/boot/config.txt`
+    1. edit the file `/boot/firmware/config.txt`
     2. remove the line `dtparam=audio=on`
     3. replace it with `dtoverlay=hifiberry-dac`
-    4. change the line to be `dtoverlay=vc4-kms-v3d,noaudio`
+    4. there should be no other lines in the config file, just dtoverlay=hifiberry-dac
+
 test it with `aplay -l`
 
 
