@@ -1,4 +1,13 @@
-Steps to success...
+Steps to success (new way)...
+1)  Download Raspberry Pi Imager (used v1.8.5)
+2)  Select pi zero w and default os, configure the settings page to enable ssh and the wifi credentials
+https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
+3) Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
+    1. edit the file `/boot/config.txt`
+    2. remove the line `dtparam=audio=on`
+    3. replace it with `dtoverlay=hifiberry-dac`
+
+Steps to success (old way)...
 
 1. flash an SD card with the lite raspbian image (downloaded [here](https://www.raspberrypi.org/downloads/raspbian/)), using Balena flash utility (on mac)
 2. Use this [tutorial](https://learn.adafruit.com/raspberry-pi-zero-creation/text-file-editing) to make it headless and connect to the wifi network.
