@@ -6,6 +6,8 @@ https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
     1. edit the file `/boot/config.txt`
     2. remove the line `dtparam=audio=on`
     3. replace it with `dtoverlay=hifiberry-dac`
+    4. change the line to be 'dtoverlay=vc4-kms-v3d,noaudio'
+
 
 Steps to success (old way)...
 
