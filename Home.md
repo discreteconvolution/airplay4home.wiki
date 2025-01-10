@@ -50,7 +50,7 @@ NOTE:  may need to solder the connection to gnd for SCK since the Pi does not dr
 
 This is how it might look after wiring to the Raspberry Pi Zero W
 
-<img src="https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529" width="200">
+<img src="https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529" width="300">
 
 Only 5 pins are required to connect to the Pi:
 | rPi pin number | DAC name | Note |
