@@ -37,17 +37,21 @@ Hardware required...
 
 I'm now buying PCM5102 boards from aliexpress for about $1 (search GY-PCM5102)
 ![image](https://github.com/user-attachments/assets/455303b7-0f4f-4c55-a1f7-fb90ec11190a)
+
 NOTE:  may need to solder the connection to gnd for SCK since the Pi does not drive they system clock; the codec needs to boot with SCK low for internal PLL to source the system clock.  This connection was not made on the batch of boards I received.  Just solder blob a jumper to gnd.
 
 This is how it might look after wiring to the Raspberry Pi Zero W
 ![rPi](https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529)
 
 Only 5 pins are required to connect to the Pi:
-+5V = rPi pin 2
-GND = rPi pin 6
-LCK (Left/Right Clock, frame sync) = rPi pin 35
-DIN (data, rPi -> DAC) = rPi pin 40
-BCK (bit clock) = rPi pin 12
+| rPi pin number | DAC name | Note |
+| -------------- | -------- | ---- |
+| 2              | +5V      |      |
+| 6              | GND      |      |
+| 35             | LCK      | Left/Right frame sync |
+| 40             | DIN      | data, rPi -> DAC |
+| 12             | BCK      | bit clock |
+
 
 these other pins should already be default config'd:
 XMT = +3.3V
