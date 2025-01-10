@@ -2,7 +2,8 @@ Steps to success (new way)...
 1)  Download Raspberry Pi Imager (used v1.8.5)
 2)  Select pi zero w and default os, configure the settings page to enable ssh and the wifi credentials
 https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
-3) SSH into the pi, let it boot and (hopefully) it will automatically connect to the wifi using the credentials configured in the Imager app
+3) SSH into the pi. Let it boot and (hopefully) it will automatically connect to the wifi using the credentials configured in the Imager app.  Use a shell to get in:
+`ssh jcraig@backyard` (for example)
 4) Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
     1. edit the file `/boot/firmware/config.txt`
     2. remove the line `dtparam=audio=on`
