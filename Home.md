@@ -49,7 +49,8 @@ I'm now buying PCM5102 boards from aliexpress for about $1 (search GY-PCM5102)
 NOTE:  may need to solder the connection to gnd for SCK since the Pi does not drive they system clock; the codec needs to boot with SCK low for internal PLL to source the system clock.  This connection was not made on the batch of boards I received.  Just solder blob a jumper to gnd.
 
 This is how it might look after wiring to the Raspberry Pi Zero W
-![rPi](https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529)
+
+<img src="https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529" width="200">
 
 Only 5 pins are required to connect to the Pi:
 | rPi pin number | DAC name | Note |
