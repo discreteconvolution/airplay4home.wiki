@@ -9,7 +9,7 @@ https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
     2. remove the line `dtparam=audio=on`
     3. replace it with `dtoverlay=hifiberry-dac`
     4. there should be no other lines in the config file, just dtoverlay=hifiberry-dac.  comment out all the other lines if they exist already.
-5)  test it with `aplay -l` we should see the hifiberry driver active
+5)  reboot and test it with `aplay -l` we should see the hifiberry driver active
 6)  Use this [tutorial](https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/) to setup shairport-sync (airplay software)
 
 
