@@ -51,12 +51,13 @@ Only 5 pins are required to connect to the Pi:
 | 35             | LCK      | Left/Right frame sync |
 | 40             | DIN      | data, rPi -> DAC |
 | 12             | BCK      | bit clock |
+
 ![rpiPins](https://github.com/user-attachments/assets/cf4c4c0b-3ea9-4d9a-ac1f-7f66f5dcade9)
 
 
 these other pins should already be default config'd:
-XMT = +3.3V
-FMT = GND
-FLT = GND
-DMP = GND
-SCL = GND
+XMT = +3.3V \
+FMT = GND \
+FLT = GND \
+DMP = GND \
+SCL = GND \
