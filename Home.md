@@ -69,4 +69,4 @@ XMT = +3.3V \
 FMT = GND \
 FLT = GND \
 DMP = GND \
-SCL = GND 
+SCK = GND 
