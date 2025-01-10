@@ -2,13 +2,14 @@ Steps to success (new way)...
 1)  Download Raspberry Pi Imager (used v1.8.5)
 2)  Select pi zero w and default os, configure the settings page to enable ssh and the wifi credentials
 https://learn.adafruit.com/raspberry-pi-zero-creation/using-rpi-imager
-3) Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
+3) SSH into the pi, let it boot and (hopefully) it will automatically connect to the wifi using the credentials configured in the Imager app
+4) Configure hifiberry DAC in the OS (from this [tutorial](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/))
     1. edit the file `/boot/firmware/config.txt`
     2. remove the line `dtparam=audio=on`
     3. replace it with `dtoverlay=hifiberry-dac`
     4. there should be no other lines in the config file, just dtoverlay=hifiberry-dac
-4)  test it with `aplay -l` we should see the hifiberry driver active
-5)  Use this [tutorial](https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/) to setup shairport-sync (airplay software)
+5)  test it with `aplay -l` we should see the hifiberry driver active
+6)  Use this [tutorial](https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/) to setup shairport-sync (airplay software)
 
 
 Steps to success (old way)...
@@ -28,6 +29,8 @@ Steps to success (old way)...
 8. reboot, and now shairport should be working.  the device is called `Raspberrypi`.  Let's change it
 9. edit `/usr/local/etc/shairport-sync.conf`
     * uncomment the line and edit for the name, `name = "YOURNAMEGOESHERE"; // This means "Hostname" -- see below. This is the name the service will advertise to iTunes.`
+
+***
 
 Hardware required...
 * Raspberry Pi Zero W
