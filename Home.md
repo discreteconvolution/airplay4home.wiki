@@ -52,7 +52,7 @@ This is how it might look after wiring to the Raspberry Pi Zero W
 
 <img src="https://github.com/user-attachments/assets/3c040a01-118a-4cc4-b3f3-4288a7c84529" width="300">
 
-Only 5 pins are required to connect to the Pi:
+Only 5 pins are required to connect to the Pi using a 3-wire i2s interface:
 | rPi pin number | DAC name | Note |
 | -------------- | -------- | ---- |
 | 2              | +5V      |      |
